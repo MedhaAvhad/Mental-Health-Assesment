@@ -1,0 +1,20 @@
+{
+  "feature_names": [
+    "Gender",
+    "Age",
+    "Year",
+    "CGPA",
+    "Marital_Status",
+    "Course"
+  ],
+  "numeric_features": [
+    "Age",
+    "CGPA"
+  ],
+  "categorical_features": [
+    "Gender",
+    "Year",
+    "Marital_Status",
+    "Course"
+  ]
+}
