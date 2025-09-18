@@ -160,10 +160,6 @@ The enhanced UI can be customized by modifying:
 - `templates/index.html` for form layout and structure
 - `templates/result.html` for results display and charts
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
 ## ⚠️ Disclaimer
 
 **Important**: This tool is for educational and research purposes only. It should not be used as a substitute for professional mental health diagnosis or treatment. The assessments provided are based on machine learning models and should not be considered as medical advice. Always consult with qualified healthcare professionals for mental health concerns.
@@ -172,3 +168,4 @@ This project is open source and available under the [MIT License](LICENSE).
 ---
 
 **Made with ❤️ for mental health awareness and education**
+
